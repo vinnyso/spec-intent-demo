@@ -1,0 +1,9 @@
+{
+  "feature": "order-cancellation",
+  "requirement": "FR-017",
+  "intent": "A customer can cancel an order until it ships.",
+  "criteria": {
+    "AC-1": "Canceling an unshipped order succeeds and its status becomes canceled.",
+    "AC-2": "Canceling a shipped order is rejected and its status stays shipped."
+  }
+}
